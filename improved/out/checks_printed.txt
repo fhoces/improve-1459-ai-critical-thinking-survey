@@ -1,0 +1,25 @@
+1. Reading of Table 4 (PDF page 10)
+   cells read: 98 (14 terms x 7 models)
+   counts of the answers sum to the printed N: enaction TRUE, knowledge TRUE, comprehension TRUE, application TRUE, analysis TRUE, synthesis TRUE, evaluation TRUE
+   stars agree with the printed p-values under * .05, ** .01, *** .001: 98 of 98
+2. Cases
+   examples shared 319 x 3 = 957; less 11 and 11 removed = 935; the paper keeps 936 (PDF page 6). Off by one.
+   by task type 374 + 303 + 259 = 936
+   936 - 930 (N of the main model) = 6 = the 2 respondents with gender 'prefer not to say' (Table 3) x 3 examples.
+   Critical thinking reported: 555 of 936 in the text, 551 of 930 in Table 4: 4 yes and 2 no among the 6.
+3. Share of examples with less or much less effort (text, PDF page 12), from the counts of Table 4
+   knowledge: 71.9 against 72  agrees
+   comprehension: 78.7 against 79  agrees
+   application: 69.3 against 69  agrees
+   analysis: 71.6 against 72  agrees
+   synthesis: 75.9 against 76  agrees
+   evaluation: 55.4 against 55  agrees
+4. Benjamini-Hochberg over 98 tests (PDF pages 6 and 7)
+   cells with a star: 15; largest printed p-value among them: 0.046
+   if the printed p-values are already corrected, the uncorrected one behind it is 0.046 x 15 / 98 = 0.0070 (0.0070 to 0.0071 given rounding); the paper prints a threshold of 0.007  agrees
+   values that repeat five times or more, a mark of this correction: 0.967 (13 cells, 7 models), 0.865 (9 cells, 5 models), 0.713 (6 cells, 3 models)
+   They repeat across models, so the correction was made over the seven models together.
+5. Base levels: 'the most common factor level' (PDF page 6)
+   task type Creation 374 of 936, gender Man 159 of 319, age 25-34 143 of 319: most common, agrees with Table 4
+   occupation: four of the five high-risk groups named on PDF page 5 have 59 + 44 + 38 + 35 = 176 of 319 respondents in Table 3 (55.2 percent), before Sales and Related is added.
+   High is then the most common level, and Table 4 uses Low as the base. DIFFERS from the stated rule. The other coefficients do not depend on this.

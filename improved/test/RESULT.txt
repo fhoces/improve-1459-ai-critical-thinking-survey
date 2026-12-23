@@ -1,0 +1,27 @@
+Tests on made-up files. They show that the code runs and does what it says, and nothing about the paper.
+passed	the chain runs from the two files to Table 4
+passed	planted effects of the logistic model come back (within 3 standard errors)
+passed	second calculation in Python: 98 coefficients equal to 0.002
+passed	second calculation: 98 standard errors equal to 1 percent
+passed	second calculation: 98 corrected p-values equal to 0.01
+passed	second calculation: same number of examples in the 7 models
+passed	switch trust_d=as_is runs and changes the output
+passed	switch z_over=examples runs and changes the output
+passed	switch nagq=9 runs and changes the output
+passed	switch linear=ml runs and changes the output
+passed	switch p=lrt runs and changes the output
+passed	exclusions, task types and dropped examples counted by hand
+passed	high-risk occupations: the five groups, plus 'Other' only when coded by hand
+passed	effort answers 1 to 5 become -2 to 2, empty stays empty
+passed	trust score by hand, item d reversed
+passed	stops on: a confidence of 6
+passed	stops on: a missing confidence
+passed	stops on: option k with no hand code
+passed	stops on: a respondent twice
+passed	stops on: an example of an unknown respondent
+passed	stops on: an occupation outside the list
+passed	stops on: a hand code for an occupation other than 'Other'
+passed	stops on: an unknown switch
+passed	a hand-coded task type replaces the option picked, and is counted
+passed	comparison: the printed table agrees with itself
+passed	comparison: five moved values and a moved main output are found

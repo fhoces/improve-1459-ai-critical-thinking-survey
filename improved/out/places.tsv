@@ -1,0 +1,12 @@
+place	date	query	result
+DataCite (openICPSR, Harvard Dataverse, Zenodo, Dryad, Mendeley Data, Figshare, OSF registrations)	2026-12-23	title, first two authors, DOI	0 candidates
+GitHub	2026-12-23	2 repository searches; repositories of the first author and account of Ian Drosos; organization microsoft with 'critical thinking'	nothing for this paper
+Zenodo	2026-12-23	title phrase	40 records, first 25 read, none of the authors
+Figshare	2026-12-23	title phrase	10 records, none related
+Hugging Face datasets	2026-12-23	critical thinking	8, none related
+Crossref	2026-12-23	record of the DOI	no related item
+First author's page, https://hankhplee.com	2026-12-23	entry of the paper	PDF, talk, posts; no data or code. The PDF has the same text as the version read
+Microsoft Research page of the paper; pages of Sarkar, Tankelevitch and Banks	2026-12-22	read	no data or code
+OSF	2026-12-22	project titles	0 results
+Harvard Dataverse, own search	2026-12-22	-	refused the script
+Publisher's page, https://dl.acm.org/doi/10.1145/3706598.3713778	2026-12-22	-	refused the script; whether it lists a supplementary file is not known

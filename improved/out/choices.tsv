@@ -1,0 +1,18 @@
+choice	options	chosen	why	place in the paper
+Trust item (d), worded against trust	reversed; as answered	reversed	a mean of the six items only makes sense with it turned; the paper is silent; switch trust_d	PDF pages 5 and 22
+How the 4 reflection items and the 6 trust items become one score	mean; sum; factor score	mean	mean and sum give the same z-score; a factor score is not mentioned	PDF pages 5 and 7
+Over what the scales are standardised	respondents kept; examples kept	respondents	they are measured once per respondent; switch z_over	PDF page 7
+Task type of each answer option	the option picked; a type given by the authors	a, b, c creation; d, e, f, g information; h, i, j advice, unless task_type_hand is filled, which then decides; the count of differences is reported	Table 1 read against the options of the questionnaire; the authors classified each example from its description and the option picked, and do not say whether they ever departed from the option	PDF pages 4, 5 and 20
+Task option k, Other	drop; code by hand	needs a hand code, the run stops without it	all 936 examples have a type in the paper	PDF pages 6 and 20
+Occupation x, Other	low; high; drop	low, unless a hand code is given; the count is reported	the paper names only the high-risk groups	PDF page 5
+Low-quality respondents and removed examples	-	read from columns filled by the holder of the data	both were judgements of the authors with no written rule	PDF pages 5 and 6
+Examples in the main model, 930 of 936	drop 'prefer not to say' on gender; other	respondents with no gender or no age are dropped	2 respondents x 3 examples = 6, and Table 4 has no such row; an inference, not stated	PDF pages 6 and 10
+Base level of occupation risk	low; high	low	as Table 4 shows, although Table 3 implies high is more common; changes only the sign of that row	PDF pages 6 and 10
+Effort answers N/A	drop from that model; zero	dropped from that model only	N differs by model in Table 4	PDF pages 5 and 10
+Confidence scores	linear, 1 to 5; categories	linear, not centred	Table 4 has one coefficient for each	PDF pages 7 and 10
+Estimator of the logistic model	Laplace; quadrature	Laplace	default of lme4, the usual software; the paper names none; switch nagq	PDF page 6
+Estimator of the linear models	REML; ML	REML	default of lme4; switch linear	PDF page 6
+Test behind the p-values	Wald, normal; likelihood ratio; t with Satterthwaite degrees of freedom	Wald, normal	not stated; switch p; Satterthwaite is not offered (needs the package lmerTest)	PDF pages 6 and 10
+Tests in the correction	98 together; 14 in each model	98 together	stated, and the printed p-values repeat across models	PDF pages 6, 7 and 10
+'(Pseudo) r square/conditional r square'	several	conditional R squared of Nakagawa and Schielzeth, pi squared over 3 as the logistic residual variance; the marginal one is also written	the paper gives no formula	PDF page 10
+Optimizer of the seven models	default of lme4; bobyqa	bobyqa	set in the code; a fit that converges does not depend on it	PDF page 6
