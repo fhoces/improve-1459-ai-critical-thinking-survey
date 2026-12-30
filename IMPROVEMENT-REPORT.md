@@ -5,8 +5,8 @@
 | Study | The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers |
 | Authors | Hao-Ping (Hank) Lee, Advait Sarkar, Lev Tankelevitch, Ian Drosos, Sean Rintel, Richard Banks and Nicholas Wilson, 2025 |
 | Version used | The CHI '25 article, https://doi.org/10.1145/3706598.3713778 |
-| Census score before | 3 of 7: code and data not published; the questionnaire is printed, the answers are not |
-| Census score after | 4 of 7: code written from the paper, never run on the survey's answers; mark "our code" |
+| Census score before | 2 of 6: code and data not published; the questionnaire is printed, the answers are not |
+| Census score after | 3 of 6: code written from the paper, never run on the survey's answers; mark "our code" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6 (claude-opus-5-6), plan and build, and a second agent on the same model for the check, under the census project's improvement protocol |
 | Cost | 3.04 dollars at API list prices: 1.72 for the searches, the code and its checks and 1.32 for the second check and this repository |
